@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dedf3eb623752411ebcb9d483204b427, type: 3}
+  m_Name: AiryWhooshBank
+  m_EditorClassIdentifier: 
+  loopingSound: {fileID: 11400000, guid: 6fb593cb7fb80403f990b4870579961d, type: 2}
+  loopingPlaybackPrefab: {fileID: 7906059980663280052, guid: 8f5c20837c44542c7a7050abec43b948,
+    type: 3}
+  highlightSounds: []
+  highlightPlaybackPrefab: {fileID: 7906059980663280052, guid: d5be4eed56bf74ebe94ea46739d535eb,
+    type: 3}
+  mainVolume: 1

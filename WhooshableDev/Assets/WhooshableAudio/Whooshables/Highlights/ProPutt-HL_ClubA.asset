@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b949ad60d6d9048baafcf3ea255bcda6, type: 3}
+  m_Name: ProPutt-HL_ClubA
+  m_EditorClassIdentifier: 
+  sounds:
+  - {fileID: 8300000, guid: e3af4ee2c59fd4917b745ef21a11bbf6, type: 3}
+  - {fileID: 8300000, guid: c988d43295e1c49f7a093c8b99e6a8a9, type: 3}
+  - {fileID: 8300000, guid: 8db1eaa8be2114984ab0893d04536eae, type: 3}
+  - {fileID: 8300000, guid: 2ba2d926d888945d7a1fa47b79ce5ecc, type: 3}
+  - {fileID: 8300000, guid: 3891990ee5f144833a689f6c8aba13b0, type: 3}
+  - {fileID: 8300000, guid: deade8ad5ea0542ada08a8b588026d42, type: 3}
+  - {fileID: 8300000, guid: 3fb219c02265c4f3e95581f63e99f4c6, type: 3}
+  - {fileID: 8300000, guid: 99d7a13ce40cf49078eea76c3ef85437, type: 3}
+  clipSelectionMode: 0
+  whooshPowerMin: 0.76
+  whooshPowerMax: 1
+  silenceAtMin: 1
+  playWhenAboveMax: 1
+  volumeDbAtMin: -32.1
+  volumeDbAtMax: -8.7
+  pitchAtMin: 0.8
+  pitchAtMax: 1.25
+  volumeScaling: 1
+  pitchRandomization: 0.084
+  coolingMode: 2
+  cooldownPowerThreshold: 0.1
+  cooldownTime: 0.7
